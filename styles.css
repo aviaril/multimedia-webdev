@@ -3,10 +3,11 @@
     --darkBackground: #130602;
     --lightOrange: #ee6306;
     --darkOrange: #8f3804;
+    --ourple: #A30262
 }
 body{
     background-color: var(--lightBackground);
-
+    padding-top: 80px;
 }
 .gradWrap{
     background-image: linear-gradient(90deg,var(--lightOrange), var(--darkOrange));
@@ -39,9 +40,16 @@ body{
 .navbar-brand:hover{
     color: var(--darkOrange);
 }
+.bg-dark{
+    background-color: var(--darkBackground) !important;
+}
+.pageLink{
+    background-image: linear-gradient( 45deg, var(--lightOrange), var(--ourple));
+    color: transparent;
+    background-clip: text;
+}
 #birdIcon{
     filter: invert(100%);
     color: var(--lightOrange);
-    -webkit-transform: scaleX(-1);
     margin-left: 10px;
 }
