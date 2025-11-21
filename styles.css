@@ -32,6 +32,7 @@ body{
     background-color: var(--darkBackground);
     width: 100%;
     color: var(--lightBackground);
+
 }
 .navbar-brand{
     color: var(--lightBackground);
@@ -39,9 +40,49 @@ body{
 .navbar-brand:hover{
     color: var(--darkOrange);
 }
+.dropdown .btn.dropdown-toggle {
+    background-color: transparent;
+    border: none;
+    filter: invert(1);
+    padding: 0;
+    margin-left: 15px;
+}
+.dropdown-toggle::after {
+    display: none;
+}
+.dropdown-menu{
+    overflow:hidden;
+}
+.hand{
+    position: absolute;
+    left: 50%;
+    down:50%;
+}
+#clock{
+    position: relative;
+    height:75vw;
+    width: 75vw;
+    margin:20px;
+    justify-content: center;
+    z-index: 0;
+}
+#secHandImage{
+    z-index: 1;
+
+}
+#minHandImage{
+    z-index: 2;
+    transform: translate(0,-100vw);
+}
+#hourHandImage{
+    z-index: 3;
+}
+#clockFaceImage{
+    position: absolute;
+    width:100%;
+}
 #birdIcon{
-    filter: invert(100%);
+    filter: invert(1);
     color: var(--lightOrange);
-    -webkit-transform: scaleX(-1);
     margin-left: 10px;
 }

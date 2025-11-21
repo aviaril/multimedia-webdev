@@ -2,24 +2,32 @@
 <html class="no-js" lang="">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aviary</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aviary</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
     <div id = "menubar" class="navbar-expand -sm - md - lg - xl" role="navigation">
         <div class="navbar navbar-fixed-top">
+            <div class="dropdown">
+                <button id="hamburger" class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <img id="hamburgerImage" src="images/hamburgerIcon.png" style="width:40px;height:40px;">
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="clock.html">clock</a></li>
+                    <li><a class="dropdown-item" href="index.html">music</a></li>
+
+                </ul>
+            </div>
             <div class="navbar-brand">
                 <img id="birdIcon" src="images/birdIcon.png" alt="Aviary" style="width:40px;height:40px;">
             </div>
-            <div class="navbar-toggler">
-                <span class="navbar-toggler-icon">
 
-                </span>
-            </div>
         </div>
     </div>
     <div class="d-flex justify-content-center">
